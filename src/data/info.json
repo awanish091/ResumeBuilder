@@ -1,0 +1,54 @@
+{
+  "name": "Robert Cooper",
+  "details": {
+    "location": "Los Angeles, CA 90291, United States",
+    "phone": "3868634342",
+    "email": "email@email.com"
+  },
+  "languages": ["Spanish", "English"],
+  "website": "robertcooper.com",
+  "profile": "Security-conscious, attentive Security Guard with years of experience...",
+  "employment": [
+    {
+      "title": "Security Guard",
+      "company": "ADT Security",
+      "location": "Port Washington",
+      "from": "April 2022",
+      "to": "Present",
+      "responsibilities": [
+        "Monitoring premises",
+        "Responding to emergencies",
+        "Surveillance activities"
+      ]
+    }
+  ],
+  "skills": [
+    "Investigation skills",
+    "Surveillance",
+    "Criminal justice knowledge",
+    "Crisis intervention"
+  ],
+  "certifications": [
+    {
+      "name": "Certified Protection Guard Program (CPGP)",
+      "institution": "International Foundation for Protection Officers",
+      "from": "2022",
+      "to": "2023"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Criminal Justice",
+      "institution": "Fordham University, New York",
+      "from": "2022",
+      "to": "2026",
+      "courses": [
+        "Foundations in Criminal Law",
+        "Crime Report Writing",
+        "Criminal Profiling",
+        "Interview Techniques",
+        "Crisis Intervention"
+      ]
+    }
+  ]
+}
